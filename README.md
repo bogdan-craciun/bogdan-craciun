@@ -1,8 +1,9 @@
 👋 Hi, I’m @bogdan-craciun
 
-👀 I’m interested in React, devops...
-
-🌱 I’m currently learning Remix.run
+🧠 System Administrator & DevOps Engineer  
+🛡️ IT Infrastructure & Security  
+🔐 ISO 27001  
+🖥️ Full-Stack Web Development background  
 
 📫 How to reach me: hello@bogdancraciun.com
 
