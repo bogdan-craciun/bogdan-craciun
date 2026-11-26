@@ -1,9 +1,9 @@
 👋 Hi, I’m @bogdan-craciun
 
-🧠 System Administrator & DevOps Engineer  
+🖥️ Full-Stack Web Developer  
+🧠 System Administration & DevOps  
 🛡️ IT Infrastructure & Security  
 🔐 ISO 27001  
-🖥️ Full-Stack Web Development background  
 
 📫 How to reach me: hello@bogdancraciun.com
 
